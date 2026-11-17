@@ -1,4 +1,5 @@
-# 单文件压缩包不进仓库（GitLab 单文件上限 100 MiB），分发用 dist/ 下的分卷
+# 分发产物不进仓库：补丁包走 GitLab Package Registry
+dist/
 *.7z
 *.zip
 *.rar
