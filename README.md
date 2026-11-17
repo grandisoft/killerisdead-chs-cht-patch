@@ -7,14 +7,18 @@
 
 ## 下载
 
-| 版本 | 文件 | 大小 | SHA-256 |
-| --- | --- | --- | --- |
-| **v1.5.2** | [KillerIsDead_CHS_CHT_v1.5.2.7z](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/releases/v1.5.2) | 135,290,198 字节（129.02 MiB） | `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8` |
+补丁本体分两卷（GitLab 单文件上限 100 MiB），**两个卷都要下载**，放在同一目录后用 7-Zip 打开 `.001` 解压：
 
-MD5：`51d990deee1fa1d774e27b9bbe9e71e7`
+| 文件 | 大小 | SHA-256 |
+| --- | --- | --- |
+| [KillerIsDead_CHS_CHT_v1.5.2.7z.001](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/raw/main/dist/KillerIsDead_CHS_CHT_v1.5.2.7z.001?inline=false) | 94,371,840 字节（90.0 MiB） | `f77cd92fd6ac1283e8948a2856bf2fff55ea9bb2173cc83268f6211ea250fcf1` |
+| [KillerIsDead_CHS_CHT_v1.5.2.7z.002](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/raw/main/dist/KillerIsDead_CHS_CHT_v1.5.2.7z.002?inline=false) | 40,918,358 字节（39.0 MiB） | `e4c55d38539a411823bbe93381ae90659d54722820bc6b315f8efd99dd00b544` |
+
+两卷合并后 135,290,198 字节（129.02 MiB），MD5 `51d990deee1fa1d774e27b9bbe9e71e7`，
+SHA-256 `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8`。
 
 压缩包内是 `KID_v1.5.2/`，含 `KidGame/`（539 个补丁文件）、`readme.txt`、`SwitchLanguage.bat`，共 541 个文件。
-补丁本体存放在 **Package Registry**，从 Release 页面下载；仓库只保留文档、切换脚本和构建参考代码。
+仓库同时保留文档、切换脚本和构建参考代码。
 
 ---
 
