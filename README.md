@@ -9,12 +9,11 @@
 
 [v1.5.2 Release 页面](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/releases/v1.5.2) → Assets 里下载补丁包。
 
-补丁本体（129 MiB）**不放进仓库**，统一放在 GitLab **Package Registry**，
-从上面的 Release 页面下载（需登录 GitLab 账号）：
+补丁本体（129 MiB）**不放进仓库**，统一放在 GitLab **Package Registry**，匿名可下载，无需登录：
 
 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| KillerIsDead_CHS_CHT_v1.5.2.7z | 135,290,198 字节（129.02 MiB） | `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8` |
+| [KillerIsDead_CHS_CHT_v1.5.2.7z](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/releases/v1.5.2/downloads/KillerIsDead_CHS_CHT_v1.5.2.7z) | 135,290,198 字节（129.02 MiB） | `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8` |
 
 MD5：`51d990deee1fa1d774e27b9bbe9e71e7`
 
