@@ -9,12 +9,12 @@
 
 | 版本 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| **v1.5.2** | [KillerIsDead_CHS_CHT_v1.5.2.7z](https://github.com/wknet1988/KillerIsDead-CHS-CHT-lang-pack/releases/tag/v1.5.2) | 135,290,198 字节（129.02 MiB） | `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8` |
+| **v1.5.2** | [KillerIsDead_CHS_CHT_v1.5.2.7z](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/releases/v1.5.2) | 135,290,198 字节（129.02 MiB） | `53cc5a013d842bf76ce33e07f87855ce0c541d11901ab4a779272a862e169dc8` |
 
 MD5：`51d990deee1fa1d774e27b9bbe9e71e7`
 
 压缩包内是 `KID_v1.5.2/`，含 `KidGame/`（539 个补丁文件）、`readme.txt`、`SwitchLanguage.bat`，共 541 个文件。
-因为单文件超过 GitHub 仓库的 100 MB 限制，**补丁本体放在 Release 附件里**，仓库只保留文档、切换脚本和构建参考代码。
+补丁本体存放在 **Package Registry**，从 Release 页面下载；仓库只保留文档、切换脚本和构建参考代码。
 
 ---
 
@@ -88,4 +88,4 @@ KidGame\Config\KidEngine.ini  →  Language=INT 或 Language=JPN
 | [docs/TECHNICAL.md](docs/TECHNICAL.md) | 槽位机制、UPK 结构、字体作用域、语音资源、换字清单 |
 | [tools/](tools/) | 构建时用到的参考脚本与依赖说明 |
 
-补丁包本体请在 [Releases](https://github.com/wknet1988/KillerIsDead-CHS-CHT-lang-pack/releases) 下载。
+补丁包本体请在 [Releases](https://gitlab.com/wknet1988/killerisdead-chs-cht-patch/-/releases) 下载。
